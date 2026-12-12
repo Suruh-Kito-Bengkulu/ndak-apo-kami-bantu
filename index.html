@@ -7,6 +7,8 @@
   <meta name="description" content="Layanan serba bisa di seluruh Bengkulu: bersih-bersih, pindahan, pasang & rakit, sopir, bantuan acara, hingga teman pendamping. WA aktif 24 jam & bisa nego harga. Ndak apo, kami bantu!" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://suruhkitobengkulu.web.id/" />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="logo.png" />
 
   <!-- Open Graph (Pratinjau WhatsApp, TikTok, Facebook, dll.) -->
   <meta property="og:type" content="website" />
@@ -110,17 +112,12 @@
       color: var(--navy);
     }
 
-    .brand-logo {
-      background: var(--navy);
-      color: var(--gold);
-      font-weight: 800;
-      font-size: 1.1rem;
-      width: 40px;
-      height: 40px;
+    .brand-logo-img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
       border-radius: 10px;
-      display: grid;
-      place-items: center;
-      letter-spacing: -1px;
+      flex-shrink: 0;
     }
 
     .brand span.sub {
@@ -776,30 +773,6 @@
       color: rgba(255, 255, 255, 0.65);
     }
 
-    /* Floating WA */
-    .floating-wa {
-      position: fixed;
-      bottom: 22px;
-      right: 22px;
-      z-index: 99;
-      background: var(--wa-green);
-      color: #FFFFFF;
-      padding: 13px 18px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.38);
-      transition: transform 0.2s;
-    }
-
-    .floating-wa:hover {
-      transform: scale(1.04);
-      background: var(--wa-dark);
-    }
-
     @media (min-width: 860px) {
       .nav-links {
         display: flex;
@@ -823,7 +796,7 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <div class="brand-logo">SK</div>
+        <img src="logo.png" alt="Logo Suruh Kito Bengkulu" class="brand-logo-img" />
         <div>
           SURUH KITO
           <span class="sub">Bengkulu • 24 Jam</span>
@@ -1061,7 +1034,7 @@
       <div class="footer-top">
         <div>
           <div class="brand" style="color:#FFFFFF; margin-bottom:8px;">
-            <div class="brand-logo" style="background:var(--gold); color:var(--navy-dark);">SK</div>
+            <img src="logo.png" alt="Logo Suruh Kito Bengkulu" class="brand-logo-img" />
             <div>
               SURUH KITO BENGKULU
               <span class="sub" style="color:rgba(255,255,255,0.7);">"Ndak apo, kami bantu!"</span>
@@ -1085,12 +1058,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- Floating WhatsApp -->
-  <a href="https://wa.me/6282231981028?text=Halo%20Suruh%20Kito%20Bengkulu%2C%20saya%20butuh%20bantuan%20jasa." target="_blank" rel="noopener" class="floating-wa" aria-label="Chat WhatsApp Suruh Kito">
-    <i data-lucide="message-circle" style="width:20px;height:20px;"></i>
-    Chat 24 Jam
-  </a>
 
   <script>
     const WA_NUMBER = "6282231981028";
