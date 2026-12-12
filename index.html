@@ -3,9 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Suruh Kito Bengkulu — Ada Kerjaan? Suruh Kito Bae</title>
-  <meta name="description" content="Layanan serba bisa di seluruh Bengkulu: bersih-bersih, pindahan, pasang & rakit, sopir, bantuan acara, hingga teman pendamping. WA aktif 24 jam & bisa nego harga." />
-  
+  <title>Suruh Kito Bengkulu — Ndak apo, kami bantu!</title>
+  <meta name="description" content="Layanan serba bisa di seluruh Bengkulu: bersih-bersih, pindahan, pasang & rakit, sopir, bantuan acara, hingga teman pendamping. WA aktif 24 jam & bisa nego harga. Ndak apo, kami bantu!" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://suruh-kito-bengkulu.github.io/ndak-apo-kami-bantu/" />
+
+  <!-- Open Graph (Pratinjau WhatsApp, TikTok, Facebook, dll.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Suruh Kito Bengkulu" />
+  <meta property="og:url" content="https://suruh-kito-bengkulu.github.io/ndak-apo-kami-bantu/" />
+  <meta property="og:title" content="Suruh Kito Bengkulu — Ndak apo, kami bantu!" />
+  <meta property="og:description" content="Butuh bantuan bersih-bersih, pindahan, rakit barang, antar-jemput, atau bantuan acara di Bengkulu? WA aktif 24 jam & bisa nego harga." />
+  <meta property="og:image" content="https://suruh-kito-bengkulu.github.io/ndak-apo-kami-bantu/banner.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="Suruh Kito Bengkulu — Ndak apo, kami bantu!" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Suruh Kito Bengkulu — Ndak apo, kami bantu!" />
+  <meta name="twitter:description" content="Layanan serba bisa di seluruh Bengkulu: bersih-bersih, pindahan, pasang & rakit, sopir, bantuan acara, hingga teman pendamping." />
+  <meta name="twitter:image" content="https://suruh-kito-bengkulu.github.io/ndak-apo-kami-bantu/banner.jpg" />
+
   <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1012,7 +1031,7 @@
             <div class="brand-logo" style="background:var(--gold); color:var(--navy-dark);">SK</div>
             <div>
               SURUH KITO BENGKULU
-              <span class="sub" style="color:rgba(255,255,255,0.7);">"Ada kerjaan? Suruh Kito bae."</span>
+              <span class="sub" style="color:rgba(255,255,255,0.7);">"Ndak apo, kami bantu!"</span>
             </div>
           </div>
           <p style="font-size:0.88rem; max-width:460px;">Melayani individu, rumah tangga, kantor, toko, kos, kontrakan, acara, dan lainnya di seluruh Bengkulu.</p>
@@ -1228,11 +1247,16 @@
       });
 
       if (filtered.length === 0) {
+        const customQuery = searchInput.value.trim();
+        const emptyMsg = customQuery
+          ? `Halo Suruh Kito Bengkulu, saya mau tanya apakah bisa bantu untuk: ${customQuery}`
+          : "Halo Suruh Kito Bengkulu, saya mau tanya layanan di luar daftar.";
+
         grid.innerHTML = `
           <div class="empty-state">
             <h3 style="color:var(--navy); margin-bottom:8px;">Layanan belum ketemu di daftar?</h3>
             <p style="color:var(--text-muted); margin-bottom:16px; font-size:0.92rem;">Jangan ragu tanya ke kami! Kebutuhan tiap orang beda-beda, InsyaAllah kami bantu carikan solusinya.</p>
-            <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Halo Suruh Kito Bengkulu, saya mau tanya apakah bisa bantu untuk: " + searchInput.value)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
+            <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(emptyMsg)}" target="_blank" rel="noopener" class="btn btn-gold btn-sm">
               Tanya Langsung via WhatsApp
             </a>
           </div>
